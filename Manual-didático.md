@@ -22,3 +22,11 @@ Na Aba 4, carregue a planta **MIMO 2×2** de exemplo e faça a síntese H∞. Co
 ## Modelagem TS e controle PDC
 
 Na Aba 6, compare **setor, TPMT e FEMT** para uma planta qLPV. Registre o modelo escolhido e abra a Aba 7 para sintetizar um PDC. Confira o diagnóstico de viabilidade e as matrizes recuperadas. O manual ilustra a exportação do script de simulação para o PathSim, e a importação de diagramas .pvm compatíveis no PathView.
+
+## Regulação TS/PDC setorial no PathView
+
+Na Aba 6, escolha o **Pêndulo Mecânico Amortecido 2D** pela via **Setor** e registre o modelo. Na Aba 7, resolva a LMI **Takagi-Sugeno PDC Relaxado**, registre o controlador e gere a prévia do .pvm com condição inicial **0.35 0**, duração de **2 s** e passo de **0,002 s**.
+
+O ControlLab mostra o Python da exportação como texto. Abra o .pvm com **Open/Import** no PathView **0.21.0** com PathSim **0.31.0** e inicie a simulação com **Run**. Para repetir a grade regular no editor, selecione **Simulation → Fixed → RK4**. Para TPMT e FEMT compatíveis, use a exportação do script PathSim da Aba 7.
+
+[Roteiro ilustrado](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.md#9-regulação-tspdc-setorial-no-pathview) · [PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.pdf) · [Projeto de exemplo](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/assets/pendulo_pdc_setor.ctrlab) · [Diagrama .pvm](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/assets/pendulo_pdc_setor.pvm) · [Referência CSV](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/assets/pendulo_pdc_setor_referencia.csv)
