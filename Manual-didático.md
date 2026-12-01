@@ -1,0 +1,24 @@
+[Início do Wiki](https://github.com/kozttah/ControlLab_Web/wiki) · [[Documentos diretores]]
+
+Abra o [ControlLab Web](https://kozttah.github.io/ControlLab_Web/) e aguarde **Motor: ready**. Use o Workspace para selecionar e registrar os modelos e controladores de cada ensaio. Ao terminar, exporte o projeto como **.ctrlab** para reabrir a sessão em outra aula.
+
+[Manual ilustrado completo](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.md) · [PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.pdf)
+
+## Nyquist e Lugar das Raízes
+
+1. Na Aba 2, avalie o sistema contínuo com numerador [-2, 2] e denominador [1, 1, 0], com compensador e ganho unitários. Observe a indentação do integrador e obtenha **P = 0, N = 2, Z = 2**, com voltas horárias positivas.
+2. Repita com numerador [0.5], denominador [1, -1] e período de amostragem de **0,2 s**. Em Nyquist, identifique a indentação em z = 1 e confira **P = N = Z = 0**. No Lugar das Raízes, use **K máx = 3** para visualizar o círculo unitário e a posição do polo fechado de ganho unitário, **z = 0,5**.
+
+## Síntese robusta MIMO
+
+Na Aba 4, carregue a planta **MIMO 2×2** de exemplo e faça a síntese H∞. Confira o γ obtido e leia as quatro matrizes do controlador **K∞**. Registre-o no Workspace para reutilizá-lo em outra operação.
+
+## ANFIS com duas saídas
+
+1. Na Aba 5, importe o [CSV de exemplo](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/assets/anfis_multi_saida.csv). Marque x1 e x2 como entradas, ya e yb como saídas e ignore a coluna auxiliar.
+2. Use três pertinências **Sino** para x2, duas **Gaussianas** para x1, fração de validação de **0,2** e **3 épocas**. Confira **6 regras, 65 amostras de treino e 16 de validação**.
+3. Compare o RMSE agregado de treino e validação. Em **Avaliar Ponto**, para x1 = −0,12 e x2 = 0,37, compare com **ya = −0,61** e **yb = 0,99**.
+
+## Modelagem TS e controle PDC
+
+Na Aba 6, compare **setor, TPMT e FEMT** para uma planta qLPV. Registre o modelo escolhido e abra a Aba 7 para sintetizar um PDC. Confira o diagnóstico de viabilidade e as matrizes recuperadas. O manual ilustra a exportação do script de simulação para o PathSim, e a importação de diagramas .pvm compatíveis no PathView.
