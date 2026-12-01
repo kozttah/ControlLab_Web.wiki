@@ -1,0 +1,15 @@
+# ControlLab Web
+
+Bancada de identificação, análise e projeto de sistemas de controle no navegador. O motor científico roda no dispositivo, e o Workspace reúne modelos, dados e controladores para uso nas sete bancadas.
+
+[Abrir o laboratório beta](https://kozttah.github.io/ControlLab_Web/) · [Repositório](https://github.com/kozttah/ControlLab_Web)
+
+## Usar em aula
+
+- [[Manual didático]] reúne percursos de laboratório e resultados de referência para Nyquist, síntese H∞, ANFIS e controle PDC.
+- [Manual ilustrado completo](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.md) · [PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.pdf) · [CSV para o ensaio ANFIS](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/assets/anfis_multi_saida.csv).
+
+## Desenvolver e auditar
+
+- [[Documentos diretores]] reúne as quatro especificações, as decisões de arquitetura e a governança das frentes F1–F9.
+- [Estado do projeto](https://github.com/kozttah/ControlLab_Web/blob/main/PROJECT_STATE.json) · [Parecer de encerramento da Fase 11](https://github.com/kozttah/ControlLab_Web/blob/main/docs/audits/handoffs/WP-UX11-06-F9-PHASE11-UX-MULTIIO-AUDIT.md).
