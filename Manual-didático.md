@@ -34,3 +34,7 @@ O ControlLab mostra o Python da exportação como texto. Abra o .pvm com **Open/
 ## Ensaios comparáveis e reproduzíveis (Fase 16)
 
 Use **Comparar controladores** no Workspace para executar dois P/PIs discretos nos mesmos cenários. O [roteiro ilustrado ARX → ensaio → relatório](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.md#13-fase-16--comparar-controladores-em-um-ensaio-reproduzível) mostra como separar treino e holdout, registrar a planta validada, comparar e reabrir os resultados no projeto `.ctrlab`. Veja nele os valores de conferência, os limites do perfil e como exportar CSV e relatório.
+
+## Inspeção de malha e projeto SISO (Fase 17)
+
+O [roteiro ilustrado da Fase 17](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.md#14-fase-17--inspecionar-a-malha-sintonizar-e-comparar) começa na Aba 2, mostra a malha e a trajetória no Workspace e compara dois controladores contínuos. Também orienta sobre sintonia discreta, regulação PDC com observador e perfis que podem ser exportados para o PathView.
