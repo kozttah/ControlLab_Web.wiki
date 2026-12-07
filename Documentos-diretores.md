@@ -12,6 +12,10 @@ O CL-DIR-001 é a referência normativa do projeto. Os documentos complementares
 | [CL-LMI-DSL-DIR-001](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_LMI_DSL_Design_Diretor_v1.0.md) | 1.0.0 | Bancada de LMIs, gramática DSL v2.0, compilação e recuperação de variáveis. |
 | [CL-ENS-DIR-001](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/Phase16-Comparable-Reproducible-Experiments.md) | 1.0.0 | Comparação A/B, cenários, rastreabilidade e reexecução da Fase 16. |
 
+## Inspeção de malha e projeto SISO
+
+- [Escopo e limites auditados da Fase 17](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/Phase17-Closed-Loop-Inspection-Proposal.md).
+
 ## Decisões de arquitetura e execução
 
 - [ADR-009](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ADR-009-personal-repository-governance.md) e [ADR-011](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ADR-011-mit-license-and-third-party-notices.md) tratam da governança e da licença.
