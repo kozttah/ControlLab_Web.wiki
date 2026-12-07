@@ -2,7 +2,7 @@
 
 ## Especificações vigentes
 
-O CL-DIR-001 é a referência normativa do projeto. Os documentos complementares detalham a interface, a modelagem TS e a bancada de LMIs. Os links apontam para os arquivos versionados no repositório.
+O CL-DIR-001 é a referência normativa do projeto. Os documentos complementares detalham a interface, a modelagem TS, a bancada de LMIs e os ensaios comparáveis. Os links apontam para os arquivos versionados no repositório.
 
 | Documento | Versão | Escopo |
 | --- | --- | --- |
@@ -10,6 +10,7 @@ O CL-DIR-001 é a referência normativa do projeto. Os documentos complementares
 | [CL-UX-DIR-001](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_Design_Diretor_v1.0.md) | 1.1.0 | Workspace, acessibilidade, apresentação de resultados e revisão das sete bancadas na Fase 11. |
 | [CL-TS-MOD-DIR-001](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_Modelagem_TS_qLPV_Diretor_v1.0.md) | 1.3.0 | Obtenção de modelos Takagi–Sugeno a partir de plantas LPV/qLPV por setor, TPMT e FEMT. |
 | [CL-LMI-DSL-DIR-001](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_LMI_DSL_Design_Diretor_v1.0.md) | 1.0.0 | Bancada de LMIs, gramática DSL v2.0, compilação e recuperação de variáveis. |
+| [CL-ENS-DIR-001](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/Phase16-Comparable-Reproducible-Experiments.md) | 1.0.0 | Comparação A/B, cenários, rastreabilidade e reexecução da Fase 16. |
 
 ## Decisões de arquitetura e execução
 
