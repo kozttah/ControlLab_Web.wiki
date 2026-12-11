@@ -12,6 +12,11 @@ O CL-DIR-001 é a referência normativa do projeto. Os documentos complementares
 | [CL-LMI-DSL-DIR-001](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_LMI_DSL_Design_Diretor_v1.0.md) | 1.0.0 | Bancada de LMIs, gramática DSL v2.0, compilação e recuperação de variáveis. |
 | [CL-ENS-DIR-001](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/Phase16-Comparable-Reproducible-Experiments.md) | 1.0.0 | Comparação A/B, cenários, rastreabilidade e reexecução da Fase 16. |
 
+## Linha 2.0
+
+- [Plano de trabalho](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_2.0_Documento_Diretor.md) e [fases e WorkPackages](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_2.0_Fases_WorkPackages.md).
+- [Proposta da bancada de controle ótimo](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_2.0_Controle_Otimo_Harmonico.md). A proposta descreve o escopo; a fila e o parecer de fechamento indicam o que foi aceito.
+
 ## Inspeção de malha e projeto SISO
 
 - [Escopo e limites auditados da Fase 17](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/Phase17-Closed-Loop-Inspection-Proposal.md).
