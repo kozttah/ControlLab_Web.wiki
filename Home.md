@@ -2,7 +2,7 @@
 
 Bancada de identificação, análise e projeto de sistemas de controle no navegador. O motor científico roda no dispositivo, e o Workspace reúne modelos, dados e controladores para uso nas sete bancadas.
 
-[Abrir o laboratório beta](https://kozttah.github.io/ControlLab_Web/) · [Repositório](https://github.com/kozttah/ControlLab_Web)
+[Abrir a versão estável 1.x](https://kozttah.github.io/ControlLab_Web/) · [Abrir a prévia 2.0](https://kozttah.github.io/ControlLab_Web/preview/) · [Repositório](https://github.com/kozttah/ControlLab_Web)
 
 ## Usar em aula
 
@@ -12,6 +12,8 @@ Bancada de identificação, análise e projeto de sistemas de controle no navega
 - [Fase 17: inspecionar, sintonizar e comparar](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.md#14-fase-17--inspecionar-a-malha-sintonizar-e-comparar) inclui PI/PID discreto e comparação SISO contínua.
 
 ## Desenvolver e auditar
+
+A linha `main` alimenta a prévia pública; a `stable` mantém a edição 1.x. Consulte a [fila da série 2.0](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_2.0_Fases_WorkPackages.md) e o [fluxo de publicação](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/PAGES_CANAIS.md).
 
 - [[Documentos diretores]] reúne as especificações, as decisões de arquitetura e a governança das frentes F1–F9.
 - [Estado do projeto](https://github.com/kozttah/ControlLab_Web/blob/main/PROJECT_STATE.json) · [Parecer de encerramento da Fase 11](https://github.com/kozttah/ControlLab_Web/blob/main/docs/audits/handoffs/WP-UX11-06-F9-PHASE11-UX-MULTIIO-AUDIT.md).
