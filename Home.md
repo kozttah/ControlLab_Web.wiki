@@ -17,3 +17,9 @@ A linha `main` alimenta a prévia pública; a `stable` mantém a edição 1.x. C
 
 - [[Documentos diretores]] reúne as especificações, as decisões de arquitetura e a governança das frentes F1–F9.
 - [Estado do projeto](https://github.com/kozttah/ControlLab_Web/blob/main/PROJECT_STATE.json) · [Parecer de encerramento da Fase 11](https://github.com/kozttah/ControlLab_Web/blob/main/docs/audits/handoffs/WP-UX11-06-F9-PHASE11-UX-MULTIIO-AUDIT.md).
+
+## Controle ótimo na prévia 2.0
+
+Roteiro em validação na prévia 2.0: reproduza o tempo mínimo de um integrador e observe a mesma política com dois tempos de simulação.
+
+[Suplemento em Markdown](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md) · [Suplemento em PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.pdf) · [Abrir a prévia 2.0](https://kozttah.github.io/ControlLab_Web/preview/)
