@@ -38,3 +38,9 @@ Use **Comparar controladores** no Workspace para executar dois P/PIs discretos n
 ## Inspeção de malha e projeto SISO (Fase 17)
 
 O [roteiro ilustrado da Fase 17](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Manual_de_Uso_ControlLab_Web.md#14-fase-17--inspecionar-a-malha-sintonizar-e-comparar) começa na Aba 2, mostra a malha e a trajetória no Workspace e compara dois controladores contínuos. Também orienta sobre sintonia discreta, regulação PDC com observador e perfis que podem ser exportados para o PathView.
+
+## Controle ótimo na prévia 2.0
+
+Roteiro em validação na prévia 2.0: reproduza o tempo mínimo de um integrador e observe a mesma política com dois tempos de simulação.
+
+[Suplemento em Markdown](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md) · [Suplemento em PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.pdf) · [Abrir a prévia 2.0](https://kozttah.github.io/ControlLab_Web/preview/)
