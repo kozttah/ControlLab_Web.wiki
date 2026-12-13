@@ -9,9 +9,15 @@ Abra o [ControlLab Web](https://kozttah.github.io/ControlLab_Web/) e aguarde **M
 1. Na Aba 2, avalie o sistema contínuo com numerador [-2, 2] e denominador [1, 1, 0], com compensador e ganho unitários. Observe a indentação do integrador e obtenha **P = 0, N = 2, Z = 2**, com voltas horárias positivas.
 2. Repita com numerador [0.5], denominador [1, -1] e período de amostragem de **0,2 s**. Em Nyquist, identifique a indentação em z = 1 e confira **P = N = Z = 0**. No Lugar das Raízes, use **K máx = 3** para visualizar o círculo unitário e a posição do polo fechado de ganho unitário, **z = 0,5**.
 
-## Síntese robusta MIMO
+## Projeto H∞ nominal na bancada MIMO
 
 Na Aba 4, carregue a planta **MIMO 2×2** de exemplo e faça a síntese H∞. Confira o γ obtido e leia as quatro matrizes do controlador **K∞**. Registre-o no Workspace para reutilizá-lo em outra operação.
+
+## Robustez a incerteza de modelo (prévia 2.0)
+
+Na Aba 4, abra **Robustez a incerteza de modelo**. Os diagramas mudam com a topologia. O ensaio de destilação 2×2 mantém planta, peso e controlador e compara o raio certificado para bloco cheio e diagonal. Veja também como configurar a meta de desempenho e registrar apenas um controlador com certificado conjunto.
+
+[Roteiro em Markdown](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Robustez_MIMO_2.0.md) · [PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Robustez_MIMO_2.0.pdf) · [Proposta técnica](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_2.0_Robustez_MIMO.md)
 
 ## ANFIS com duas saídas
 
