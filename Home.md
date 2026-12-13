@@ -29,3 +29,5 @@ Roteiro em validação na prévia 2.0: reproduza o tempo mínimo de um integrado
 Compare a síntese H∞ nominal com a análise e a síntese para uma família de plantas. O roteiro troca a topologia da incerteza e compara bloco cheio com blocos independentes no mesmo exemplo 2×2.
 
 [Roteiro em Markdown](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Robustez_MIMO_2.0.md) · [PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Robustez_MIMO_2.0.pdf) · [Abrir a prévia](https://kozttah.github.io/ControlLab_Web/preview/)
+
+No [ensaio de Nyquist MIMO, estabilidade e desempenho robusto](https://github.com/kozttah/ControlLab_Web/wiki/Nyquist-MIMO,-estabilidade-e-desempenho-robusto), mantenha o mesmo controlador e compare o Nyquist nominal, a tolerância à incerteza e uma meta robusta. Inclui o seletor de ordem máxima do D e a comparação com e sem escala.
