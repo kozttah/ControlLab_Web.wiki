@@ -50,3 +50,7 @@ O [roteiro ilustrado da Fase 17](https://github.com/kozttah/ControlLab_Web/blob/
 Roteiro em validação na prévia 2.0: reproduza o tempo mínimo de um integrador e observe a mesma política com dois tempos de simulação.
 
 [Suplemento em Markdown](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md) · [Suplemento em PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.pdf) · [Abrir a prévia 2.0](https://kozttah.github.io/ControlLab_Web/preview/)
+
+### Nyquist MIMO e desempenho robusto (prévia 2.0)
+
+[Ensaio com o mesmo K: Nyquist nominal, estabilidade e desempenho robusto](https://github.com/kozttah/ControlLab_Web/wiki/Nyquist-MIMO,-estabilidade-e-desempenho-robusto). Compare as metas 0,55 e 0,59 e explique por que a cota com estrutura pode certificar quando o teste sem escala não certifica.
