@@ -29,3 +29,5 @@ O CL-DIR-001 é a referência normativa do projeto. Os documentos complementares
 - [AGENTS.md](https://github.com/kozttah/ControlLab_Web/blob/main/AGENTS.md), [CODEOWNERS](https://github.com/kozttah/ControlLab_Web/blob/main/CODEOWNERS) e [PROJECT_STATE.json](https://github.com/kozttah/ControlLab_Web/blob/main/PROJECT_STATE.json) registram responsabilidades, WorkPackages e gates.
 
 - [Proposta técnica da bancada de robustez MIMO da prévia 2.0](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_2.0_Robustez_MIMO.md): interconexões, classes de incerteza e critérios de análise e síntese.
+
+- [Fase 4 da série 2.0: síntese H∞ por LMI, D–K e Nyquist MIMO](https://github.com/kozttah/ControlLab_Web/blob/main/docs/architecture/ControlLab_Web_2.0_MIMO_LMI_Nyquist.md).
