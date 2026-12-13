@@ -23,3 +23,9 @@ A linha `main` alimenta a prévia pública; a `stable` mantém a edição 1.x. C
 Roteiro em validação na prévia 2.0: reproduza o tempo mínimo de um integrador e observe a mesma política com dois tempos de simulação.
 
 [Suplemento em Markdown](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md) · [Suplemento em PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.pdf) · [Abrir a prévia 2.0](https://kozttah.github.io/ControlLab_Web/preview/)
+
+## Robustez MIMO na prévia 2.0
+
+Compare a síntese H∞ nominal com a análise e a síntese para uma família de plantas. O roteiro troca a topologia da incerteza e compara bloco cheio com blocos independentes no mesmo exemplo 2×2.
+
+[Roteiro em Markdown](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Robustez_MIMO_2.0.md) · [PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Robustez_MIMO_2.0.pdf) · [Abrir a prévia](https://kozttah.github.io/ControlLab_Web/preview/)
