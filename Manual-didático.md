@@ -62,6 +62,10 @@ A rota em malha de 1 a 5 estados não muda. Para 6 a 20 estados, carregue **Rede
 
 A bateria em malha fechada separa chegada, permanência, saídas com retorno e falhas. O limite de dimensão não garante que toda configuração caiba no dispositivo, e os resultados não certificam estabilidade, alcance ou otimalidade. Veja o [roteiro sem malha](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md#6-modo-experimental-sem-malha).
 
+#### GPI direta por diferenciação reversa
+
+Na Fase 9, para problemas sem malha, **Método de treino → GPI direta (diferenciação reversa)** é uma alternativa optativa ao legado. Ela usa a dinâmica e o custo para diferenciar a atualização harmônica através da integração RK4, sem ensinar o ator com rótulos de uma busca. O crítico fica congelado enquanto o ator melhora. Compare blocos B1 e B5 mantendo as mesmas 40 épocas do crítico, 80 do ator, sementes e partidas. Na rota direta o Gauss–Newton e o aquecimento supervisionado ficam desligados; o treino admite até oito entradas, mas a enumeração para comparar políticas continua limitada a 81 comandos conjuntos. Compare chegada, permanência, falhas e tempo de treino, não só o escore. Veja os [passos e limites do ensaio sem malha](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md#6-modo-experimental-sem-malha).
+
 ### Nyquist MIMO e desempenho robusto (prévia 2.0)
 
 [Ensaio com o mesmo K: Nyquist nominal, estabilidade e desempenho robusto](https://github.com/kozttah/ControlLab_Web/wiki/Nyquist-MIMO,-estabilidade-e-desempenho-robusto). Compare as metas 0,55 e 0,59 e explique por que a cota com estrutura pode certificar quando o teste sem escala não certifica.
