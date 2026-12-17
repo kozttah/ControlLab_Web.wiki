@@ -54,7 +54,7 @@ Roteiro em validação na prévia 2.0: reproduza o tempo mínimo de um integrado
 
 ### Controle ótimo sem malha (experimental)
 
-A rota em malha de 1 a 5 estados não muda. Para 6 a 20 estados, carregue **Sistema dissipativo 6D · aproximação sem malha** na galeria de Controle ótimo. O modo treina um ator e um crítico e, na simulação, usa só o ator, inclusive após a chegada. Gauss–Newton começa desligado e só atua no treino. Para comparar as opções, mantenha as mesmas sementes e partidas.
+A rota em malha de 1 a 5 estados não muda. Para 6 a 20 estados, carregue **Rede térmica não linear 6D · aproximação sem malha** na galeria de Controle ótimo. Só as zonas 1 e 4 recebem comandos diretamente; as demais respondem pela troca de calor. Em **Arquitetura das redes**, escolha separadamente as camadas e larguras do ator e do crítico; o diagrama distingue pesos treináveis de ativações e escalas fixas. O modo treina um ator e um crítico e, na simulação, usa só o ator, inclusive após a chegada. Gauss–Newton começa desligado e só atua no treino. Para comparar as opções, mantenha as mesmas sementes e partidas.
 
 A bateria em malha fechada separa chegada, permanência, saídas com retorno e falhas. O limite de dimensão não garante que toda configuração caiba no dispositivo, e os resultados não certificam estabilidade, alcance ou otimalidade. Veja o [roteiro sem malha](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md#6-modo-experimental-sem-malha).
 
