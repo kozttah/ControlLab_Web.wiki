@@ -66,6 +66,12 @@ A bateria em malha fechada separa chegada, permanência, saídas com retorno e f
 
 Na Fase 9, para problemas sem malha, **Método de treino → GPI direto (experimental)** é uma alternativa optativa ao legado. Ela usa a dinâmica e o custo para diferenciar a atualização harmônica através da integração RK4, sem ensinar o ator com rótulos de uma busca. O crítico fica congelado enquanto o ator melhora. Compare blocos B1 e B5 mantendo as mesmas 40 épocas do crítico, 80 do ator, sementes e partidas. Na rota direta o Gauss–Newton e o aquecimento supervisionado ficam desligados; o treino admite até oito entradas, mas a enumeração para comparar políticas continua limitada a 81 comandos conjuntos. Compare chegada, permanência, falhas e tempo de treino, não só o escore. Veja os [passos e limites do ensaio sem malha](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md#6-modo-experimental-sem-malha).
 
+#### VI harmônica e perda do ator (Fase 10)
+
+No modo sem malha, em **Método de treino**, selecione **VI harmônica + refinamento D16 (sugerido)**. A VI calcula o crítico por alvos de Bellman congelados e busca gulosa aproximada no modelo, sem consultar o ator. Depois, em **Personalizar perda do ator**, escolha separadamente os termos e pesos de pré-treino e refinamento. Para comparar novas perdas mantendo os mesmos pesos do crítico, use **Ajustar só o ator (crítico congelado)** e repita a bateria com as mesmas partidas. Projetos anteriores conservam o método salvo.
+
+D16 é uma sugestão de partida, não uma garantia de desempenho nem de que as épocas de referência cabem no dispositivo. Se a verificação recusar o orçamento, a sugestão de épocas menores só é aplicada por escolha do usuário e mantém o horizonte e os pesos. Veja o [roteiro do painel](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md#configurar-a-vi-harm%C3%B4nica-e-a-perda-do-ator) e a [comparação por semente no VANT 6D](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Ensaio_VANT_VI_Fase_10.md), um ensaio em Python nativo, sem certificado de estabilidade.
+
 ### Nyquist MIMO e desempenho robusto (prévia 2.0)
 
 [Ensaio com o mesmo K: Nyquist nominal, estabilidade e desempenho robusto](https://github.com/kozttah/ControlLab_Web/wiki/Nyquist-MIMO,-estabilidade-e-desempenho-robusto). Compare as metas 0,55 e 0,59 e explique por que a cota com estrutura pode certificar quando o teste sem escala não certifica.
