@@ -52,6 +52,12 @@ Roteiro em validação na prévia 2.0: reproduza o tempo mínimo de um integrado
 [Suplemento em Markdown](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md) · [Suplemento em PDF A4](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.pdf) · [Abrir a prévia 2.0](https://kozttah.github.io/ControlLab_Web/preview/)
 
 
+### Motor de cálculo no controle ótimo
+
+Em **Controle ótimo → Malha e cálculo → Motor de cálculo**, escolha **Python (referência)**, **Rust/WASM** ou **Automático**. O painel distingue a escolha para a próxima operação do motor efetivo na última síntese, treino ou simulação. **Híbrido** significa que parte da operação foi executada em Python e parte em Rust/WASM. Trocar a opção de motor não altera a procedência de um resultado salvo.
+
+Nos perfis auditados, **Automático** usou Rust/WASM na síntese em malha uniforme, e o modo híbrido na adaptativa e no treino da VI compatível. Os GPIs e o diagnóstico separado executaram em Python no Automático. **Rust/WASM** explícito não troca de motor silenciosamente: quando uma rota não está disponível, o painel informa o motivo. Veja a [auditoria por perfil, métodos e dados de desempenho](https://github.com/kozttah/ControlLab_Web/blob/main/docs/audits/FASE_13_COV15_RUST.md), também para os casos que não chegaram ao ganho esperado. Os tempos medidos no Chromium em desktop não representam necessariamente o seu dispositivo.
+
 #### Alvo por ponto e estabilização local
 
 Em **Alvo e custo instantâneo**, selecione **Ponto com estabilização local** e informe o ponto e, se houver, as referências constantes. A bancada procura um comando de equilíbrio admissível e constrói uma região terminal em torno dele. Ela recusa o ponto quando não consegue verificar um equilíbrio admissível, sem substituir o alvo. Em **Referências constantes e comparação local**, alterne **Aplicar LQR local dentro da região** e repita o ensaio sem resolver de novo, mantendo a mesma política até o primeiro contato. Compare a chegada e, separadamente, a permanência após o contato. Os testes feitos na região são verificações numéricas por amostragem, não um certificado de estabilidade do sistema não linear. Leia o [roteiro e os limites do alvo por ponto](https://github.com/kozttah/ControlLab_Web/blob/main/docs/manual/Suplemento_Controle_Otimo_2.0.md#informar-um-ponto-e-comparar-a-estabiliza%C3%A7%C3%A3o-local).
